@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>For My Giri 💖</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      overflow: hidden;
+      color: white;
+    }
+
+    .container {
+      margin-top: 12%;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.3em;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    #countdown {
+      margin-top: 25px;
+      font-size: 1.4em;
+      font-weight: bold;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 12px 28px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      background-color: white;
+      color: #ff4e8b;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Giridhar 💘</h1>
+
+  <p>
+    It all started on January 2…  
+    A normal day that slowly became the most special chapter of my life.  
+
+    I didn’t know that day would bring someone who feels like home,  
+    someone who understands my silence,  
+    someone who makes distance feel small.  
+
+    You are not just my love —  
+    you are my peace, my strength, my safest place.  
+  </p>
+
+  <div id="countdown"></div>
+
+  <button onclick="startSurprise()">Click Me 💖</button>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav" type="audio/wav">
+</audio>
+
+<canvas id="confetti"></canvas>
+
+<script>
+  // COUNTING SINCE JAN 2, 2026
+  var startDate = new Date("Jan 2, 2026 00:00:00").getTime();
+
+  setInterval(function() {
+    var now = new Date().getTime();
+    var distance = now - startDate;
+
+    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("countdown").innerHTML =
+      "Since Jan 2, my heart chose you 💞<br>" +
+      days + " days " + hours + " hrs " +
+      minutes + " mins " + seconds + " secs";
+  }, 1000);
+
+
+  function startSurprise() {
+    document.getElementById("bgMusic").play();
+    startConfetti();
+    alert("No matter where life takes us, my heart will always choose you 💘");
+  }
+
+  // CONFETTI
+  const canvas = document.getElementById('confetti');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  const pieces = [];
+  for (let i = 0; i < 200; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      size: Math.random() * 8 + 4,
+      speed: Math.random() * 3 + 2
+    });
+  }
+
+  function startConfetti() {
+    setInterval(updateConfetti, 20);
+  }
+
+  function updateConfetti() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = "white";
+
+    pieces.forEach(piece => {
+      piece.y += piece.speed;
+      if (piece.y > canvas.height) piece.y = 0;
+      ctx.fillRect(piece.x, piece.y, piece.size, piece.size);
+    });
+  }
+</scr</div>
+
+<audio id="bgMusic" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_115b9c0f1f.mp3?filename=romantic-background-112191.mp3" type="audio/mp3">
+</audio>
+
+<script>ipt>
+
+</body>
+</html>https://cdn.pixabay.com/download/audio/2022/03/15/audio_115b9c0f1f.mp3?filename=romantic-background-112191.mp3
